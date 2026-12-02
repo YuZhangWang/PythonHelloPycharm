@@ -30,7 +30,7 @@
 | 原始目录 | `Python/01HelloPycharm` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonHelloPycharm`](https://github.com/YuZhangWang/PythonHelloPycharm) |
-| 配套博客 | [Hello Pycharm](https://yuzhang.wang/project-python-hello-pycharm/) |
+| 配套博客 | [Hello Pycharm](https://yuzhang.wang/302-python-hello-pycharm/) |
 
 ## 目录结构
 
@@ -147,7 +147,7 @@ PoisonShrink = 2  # 吃毒缩短格数
 
 ## 相关文章
 
-- 博客文章：[Hello Pycharm](https://yuzhang.wang/project-python-hello-pycharm/)
+- 博客文章：[Hello Pycharm](https://yuzhang.wang/302-python-hello-pycharm/)
 - GitHub 仓库：[PythonHelloPycharm](https://github.com/YuZhangWang/PythonHelloPycharm)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 

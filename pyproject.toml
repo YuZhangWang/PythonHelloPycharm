@@ -1,0 +1,23 @@
+# @author: YuZhangWang
+# @date: 2026-11-10 03:53:55
+# @link: https://yuzhang.wang/
+
+[project]
+name = "01hellopycharm"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "YuZhangWang", email = "YuZhangWang233@163.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+01hellopycharm = "_01hellopycharm:main"
+
+[tool.uv.build-backend]
+module-name = "_01hellopycharm"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
